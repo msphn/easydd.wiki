@@ -23,3 +23,5 @@ If you'd like to help testing different clients please follow that checklist:
     Does every image appear underneath the dropzone?
 
 5. Please repeat step 1-4 twice to ensure it works.
+
+For mobile devices there is no "drop", you basically just click on it and it offers you options to select a file like from "gallery", "files" or from "camera". If you are testing a mobile device, just replace the drop case with a camera - just to make sure the direct input of a camera works.

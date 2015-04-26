@@ -2,6 +2,8 @@ Testing is an important part of software engineering.
 
 The demo page is currently only allowing images of type GIF, PNG and JPEG and with a maximum filesize of 250kb. Please respect these limits while testing.
 
+Testpage: http://cookiekiller.github.io/easydd/
+
 If you'd like to help testing different clients please follow that checklist:
 
 1. Drop a single image over at the dropzone
